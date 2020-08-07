@@ -12,3 +12,7 @@ end
 blockSize=[2160 3840];  
   
 blockproc(T,blockSize,@cropAndSaveBlock);  
+  
+  
+  
+https://2.gigafile.nu/0814-k938604f7a12416fb131350b7a56638a5
